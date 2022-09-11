@@ -1,0 +1,5 @@
+Welcome to the apheleia wiki!
+
+Apheleia is documented in the [[https://github.com/radian-software/apheleia/blob/main/README.md][README]], here lies some advanced tips and tricks that don't really make sense as part of a README.
+
+If you have something you think would be a good candidate, please submit an issue and tell us about it!
